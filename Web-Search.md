@@ -1,3 +1,5 @@
+The following websites are included in the web search
+
 1. `www.allrecipes.com/recipe/*`
 1. `cooking.nytimes.com/recipes/*`
 1. `www.bbcgoodfood.com/recipes/*`
