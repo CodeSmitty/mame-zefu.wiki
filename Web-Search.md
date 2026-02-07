@@ -36,7 +36,6 @@
 1. `*.thewoksoflife.com/*`
 1. `*.cookieandkate.com/*`
 1. `www.jocooks.com/recipes/*`
-1. `=> cookingclassy.com`
 1. `www.twopeasandtheirpod.com/*`
 1. `*.forktospoon.com/*`
 1. `altonbrown.com/recipes/*`
