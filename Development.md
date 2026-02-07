@@ -6,8 +6,7 @@
 
 ### Setup
 ```
-bundle install
-bin/rails db:setup
+bin/setup
 bin/dev
 ```
 
