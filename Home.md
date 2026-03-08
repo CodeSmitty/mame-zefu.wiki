@@ -150,6 +150,12 @@ Run RuboCop:
 bin/rubocop
 ```
 
+ERB Lint:
+
+```bash
+bundle exec erb_lint --lint-all
+```
+
 ## Project Structure (High-level)
 
 - `app/` – Rails MVC code, policies, views, assets
