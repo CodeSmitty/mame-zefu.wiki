@@ -142,6 +142,8 @@ bundle exec rspec
 
 Coverage output is generated in `coverage/`.
 
+For Docker setup and headless browser tests, see [Docker Development](Docker-Development).
+
 ## Linting
 
 Run RuboCop:

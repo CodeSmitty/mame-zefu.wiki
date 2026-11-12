@@ -51,10 +51,33 @@ Examples:
 bin/docker/rubocop
 bin/docker/rspec
 bin/docker/rspec spec/models/recipes_spec.rb
+bin/docker/rspec spec/features/recipes/user_filters_favorites_spec.rb
 bin/docker/erb_lint
 bin/docker/prettier
 bin/docker/lint
 ```
+
+### JavaScript feature tests
+
+The development image includes Chromium and ChromeDriver. Capybara feature
+specs marked `js: true` run in headless Chromium; other feature specs use the
+default RackTest driver.
+
+On a fresh setup, prepare the databases and compile assets before running the
+tests:
+
+```bash
+docker compose build web
+bin/docker/setup
+bin/docker/rails assets:precompile
+bin/docker/rspec
+```
+
+Rebuild the `web` image after updates to `Dockerfile.dev`. If `web` is already
+running, recreate it with `bin/docker/dev -d --build` so the scripts use the
+updated image. The browser loads JavaScript dependencies from CDNs, so these
+tests require network access to those hosts. GitHub Actions also compiles assets
+and runs the JavaScript feature specs as part of the full test suite.
 
 Rails and database shells:
 
